@@ -1,5 +1,5 @@
 # WARNING ⚠️
-This project has been moved to (https://github.com/memobotai/memo)[memobotai/memo]
+This project has been moved to [memobotai/memo](https://github.com/memobotai/memo)
 
 # Memo
 
