@@ -1,3 +1,6 @@
+# WARNING ⚠️
+This project has been moved to (https://github.com/memobotai/memo)[memobotai/memo]
+
 # Memo
 
 Memo is a local-first AI desktop app built with Electron, React, TypeScript and
